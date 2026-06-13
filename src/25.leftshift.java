@@ -1,0 +1,10 @@
+import java.util.Scanner;
+class leftshift {
+    public static void main(String[]args){
+        Scanner input = new Scanner(System.in);
+        System.out.println("enter the number:");
+        int num=input.nextInt();
+        int result =num<<11;
+        System.out.println("your result is:"+result);
+    }
+}
